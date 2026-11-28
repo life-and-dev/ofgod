@@ -24,10 +24,11 @@ and
 and
 
 > There is
+>
 > * one body and **one Spirit** (just as you were called to the one hope that belongs to your call)
 > * one [Lord](../../../kingdom/christ.md),
 > * one [faith](../../../kingdom/drafts/saved/belief-the-lord.md),
-> * one [baptism](../../../kingdom/drafts/saved/baptize/proof/baptism-formula.md),
+> * one [baptism](../../../kingdom/drafts/saved/baptize/proof/matthew-28-19.md),
 > * one God and Father of all, who is over all and through all and in all.
 >
 > -- Ephesians 4:4-6 (ESV)
