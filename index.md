@@ -135,7 +135,7 @@ While God's attributes describe what He is like in His essential being, His pers
 * God does good to both good and evil (Matthew 5:45; Luke 6:35)
 * God rewards people (Matthew 6:1,4,6,18; Hebrews 11:6)
 * God wants people to seek Him (Matthew 11:25-27; Luke 10:21)
-* God sent His beloved [son](https://son.ofgod.info) to save the world (John 3:16-18; Romans 5:8; 1 John 4:9-10)
+* God sent His beloved [son](https://son.ofgod.info/titles/son-of-god) to save the world (John 3:16-18; Romans 5:8; 1 John 4:9-10)
 * God is kind (Luke 6:35; Romans 2:4; Ephesians 2:7; Titus 3:4)
 * God has no partiality (Romans 2:11; Deuteronomy 10:17; Job 34:19; Acts 10:34; Ephesians 6:9; Colossians 3:25)
 * God comforts those in tribulation (2 Corinthians 1:3-4; Isaiah 51:12, 66:13)
