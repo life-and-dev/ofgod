@@ -17,9 +17,9 @@ Which directly translates to:
 
 The name, יְהוָ֖ה, is the [Tetragrammaton](https://en.wikipedia.org/wiki/Tetragrammaton). Different groups transliterate the third Hebrew letter, ו, differently.
 
-**YHWH** is the dominant academic spelling and is common in [encyclopedias](https://www.britannica.com/topic/Yahweh), biblical scholarship, many Christian reference works, and parts of the Hebrew Roots or Sacred Name movements. According to the [Jehovah's Witnesses](https://wol.jw.org/en/wol/d/r1/lp-e/1001077415) another possible transliteration is `JHVH`, therefore they write the divine name as "`J`E`H`O`V`A`H`".
+**YHWH** is the dominant academic spelling and is common in [encyclopedias](https://www.britannica.com/topic/Yahweh), biblical scholarship, many Christian reference works, and parts of the Hebrew Roots or Sacred Name movements. According to the [Jehovah's Witnesses](https://wol.jw.org/en/wol/d/r1/lp-e/1001077415) another possible transliteration is **JHVH**, therefore they write the divine name as "**J*e*H*o*V*a*H**".
 
-`YHWH` is common in Jewish-English and Judaic teaching contexts, including [Sefaria](https://www.sefaria.org/topics/the-tetragrammaton), Jewish Mystic or Kabbalah contexts, and some Christian Hebrew teachers such as [Hebrew4Christians](https://hebrew4christians.com/Names_of_G-d/YHWH/yhvh.html#loaded). Therefore, some Bible translations like Rotherham's Emphasized, JB, NJB, WEB and LSB, therefore render "`Y`A`H``W`E`H`".
+**YHWH** is common in Jewish-English and Judaic teaching contexts, including [Sefaria](https://www.sefaria.org/topics/the-tetragrammaton), Jewish Mystic or Kabbalah contexts, and some Christian Hebrew teachers such as [Hebrew4Christians](https://hebrew4christians.com/Names_of_G-d/YHWH/yhvh.html#loaded). Therefore, some Bible translations like Rotherham's Emphasized, JB, NJB, WEB and LSB, therefore render "**Y*a*HW*e*H**".
 
 ### Pronounciation
 
@@ -38,12 +38,12 @@ To summarize:
 | Term               | Meaning in this article                                                                                                                               |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Tetragrammaton** | The four Hebrew letters יְהוָ֖ה                                                                                                                          |
-| **YHWH**           | Tetragrammaton transliteration used by majority of academics, encyclopedias, bible scholars, Hebrew Roots, Sacred Name movements, Jehovah's Witnesses |
-| **YHVH**           | Tetragrammaton transliteration used by majority of Judaic teachings, Jewish Mystic and Kabbalah                                                       |
-| **Yahweh**         | A common scholarly pronunciation, but still an approximation.                                                                                         |
+| **LORD / GOD**     | Common English Bible conventions often used where the Hebrew text has יְהוָֽה                                                                            |
 | **Jehovah**        | A traditional English form of the divine name.                                                                                                        |
-| **Yahuah**         | A reconstructionist pronunciation motivated by Hebrew names with Yah, Yahu, or -yahu sounds.                                                          |
-| **LORD / GOD**     | Common English Bible conventions often used where the Hebrew text has YHWH.                                                                           |
+| **YHVH**           | Tetragrammaton transliteration used by majority of Judaic teachings, Jewish Mystic and Kabbalah                                                       |
+| **YHWH**           | Tetragrammaton transliteration used by majority of academics, encyclopedias, bible scholars, Hebrew Roots, Sacred Name movements, Jehovah's Witnesses |
+| **Yahweh**         | A common scholarly pronunciation, but still an approximation.                                                                                         |
+| **Yahuah**         | A reconstructionist pronunciation motivated by Hebrew names with matching letters but pronounced with "yah" or "yahu" sounds.                         |
 
 The point is not to force one pronunciation on everyone, but to preserve the distinction between God's personal name, His character and His authority, and the more general titles "god" and "lord". A name can identify who is being discussed, while the meaning of that name reveals what He is like and what authority He has.
 
