@@ -38,7 +38,7 @@ To summarize:
 | Term               | Meaning in this article                                                                                                                               |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Tetragrammaton** | The four Hebrew letters יְהוָ֖ה                                                                                                                          |
-| **LORD / GOD**     | Common English Bible conventions often used where the Hebrew text has יְהוָֽה                                                                            |
+| **LORD / GOD**     | Common English Bible conventions often used where the Hebrew name יְהוָֽה appears.                                                                       |
 | **Jehovah**        | A traditional English form of the divine name.                                                                                                        |
 | **YHVH**           | Tetragrammaton transliteration used by majority of Judaic teachings, Jewish Mystic and Kabbalah                                                       |
 | **YHWH**           | Tetragrammaton transliteration used by majority of academics, encyclopedias, bible scholars, Hebrew Roots, Sacred Name movements, Jehovah's Witnesses |
