@@ -5,7 +5,7 @@ keywords: Yahweh, Jehovah, I AM, Ancient of Days, Father God, LORD of hosts, El 
 
 # Our Father God
 
-Have you ever struggled to understand who God really is? 
+Have you ever struggled to understand who God really is?
 
 Perhaps you've wondered whether you can truly trust Him, or maybe you've questioned what His character is actually like. Many people carry misconceptions about God—viewing Him as distant, angry, or unpredictable. For some, these distorted views stem from painful experiences with earthly fathers who fell short. For others, religious traditions have obscured the true picture of who God is. The tragedy is that many don't know what the Bible actually reveals about His nature and personality.
 
@@ -24,7 +24,6 @@ God's name is transliterated from Hebrew as [YHWH](name.md) also known as the te
 * "The Everlasting God" *(El Olam)* (Genesis 21:33; Isaiah 40:28)
 * "LORD who provides" *(Adonai Yireh / Yahweh Yireh)* (Genesis 22:2,14)
 * "God of Abraham, Isaac, and Jacob" (Exodus 3:6,15-16)
-* "[I AM THAT I AM](https://eternal.family.net.za/god/father/i-am)" / "who was and who is" *(Ehyeh asher Ehyeh)* (Exodus 3:14–15; Isaiah 48:12; Revelation 1:8; Revelation 4:8; Revelation 11:17; Revelation 16:5)
 * "God Almighty" *(El Shaddai)* (Exodus 15:6)
 * "LORD your healer" *(Adonai Roph'ekha)* (Exodus 15:26)
 * "LORD my Miracle/Banner" *(Adonai Nissi)* (Exodus 17:15)
