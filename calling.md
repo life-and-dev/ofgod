@@ -3,7 +3,7 @@ description: A biblical critique of finding a 'spiritual calling', emphasizing o
 keywords: spiritual calling, god's will, christian purpose, biblical gifts, obedience, spiritual quest
 ---
 
-# Calling
+# The Calling of God
 
 Many believers grapple with the question of their spiritual identity and purpose. This article examines the popular concept of a "spiritual calling" (Hebrews 3:1) through a biblical lens, exploring whether God indeed assigns a singular, lifelong "quest" or "superpower" to each individual, or if His will for us is revealed differently in Scripture.
 

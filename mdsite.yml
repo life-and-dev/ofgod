@@ -4,6 +4,8 @@ features:
     - about
     - disclaimer
 menu:
+  - name
+  - spirit
   - calling:
     - noah
     - abraham-isaac
@@ -21,9 +23,8 @@ menu:
     - hezekiah
     - jeremiah
     - mary
-  - name
-  - trust
   - appearance
+  - trust
 site:
   canonical: https://ofgod.info
   favicon: logo.svg

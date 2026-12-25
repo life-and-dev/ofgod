@@ -3,7 +3,7 @@ description: Learn about God's name YHWH, why English Bibles often substitute it
 keywords: YHWH, YHWH, Yahweh, Jehovah, LORD, God's name, Tetragrammaton, Hebrew Bible
 ---
 
-# God's Name
+# The Name of God
 
 > “My people will know My name; therefore in that day they will know that it is I who foretold it.” — Isaiah 52:6
 

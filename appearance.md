@@ -3,7 +3,7 @@ description: Biblical accounts of people seeing God, including appearances to Ab
 keywords: appearance of God, seeing God, God the Father, Abraham, Moses, Mount Sinai, divine glory, biblical visions
 ---
 
-# Appearance of the Father
+# The Appearance of God
 
 Is it true that the only way someone could see God, is by a visions? Jesus said ["no man hath seen God at any time"](#yet-no-one-ever-seen-god). For example we read in Genesis 15:1, 28:13; 1 Kings 3:5, 9:2, 11:9,22:19-22; Isaiah 6:1-5; Ezekiel 1:26-28; Daniel 7:9-14; Amos 7:7; Revelation 5:1-8 that these people saw visions.
 
