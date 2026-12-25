@@ -67,7 +67,7 @@ While God's titles often emphasize His roles and relationships, His attributes d
 #### God's Nature and Essence
 
 * [God is not limited by our timeline](https://eternal.family.net.za/god/father/time)
-* God is spirit (John 4:24; 2 Corinthians 3:17)
+* [God is spirit](spirit.md) (John 4:24; 2 Corinthians 3:17)
 * God is invisible (Colossians 1:15; 1 Timothy 1:17, 6:16; Hebrews 11:27)
 * God is not a human (Numbers 23:19; 1 Samuel 15:29; Hosea 11:9)
 * God is eternal (Genesis 21:33; Deuteronomy 33:27; Psalm 90:2, 93:2, 102:12,24-27; Isaiah 40:28, 57:15; Jeremiah 10:10; Romans 16:26; 1 Timothy 1:17, 6:16; Hebrews 13:8)
@@ -130,7 +130,7 @@ While God's attributes describe what He is like in His essential being, His pers
 * God is near to those who call upon Him (Psalm 145:18; James 4:8)
 * God is willing to reason together (Isaiah 1:18)
 * God teaches (Isaiah 48:17, 54:13; Psalm 25:8-9, 32:8)
-* God does not rule by violence but by His Spirit (Zechariah 4:6)
+* God does not rule by violence but by [His Spirit](spirit.md) (Zechariah 4:6)
 * God does good to both good and evil (Matthew 5:45; Luke 6:35)
 * God rewards people (Matthew 6:1,4,6,18; Hebrews 11:6)
 * God wants people to seek Him (Matthew 11:25-27; Luke 10:21)
