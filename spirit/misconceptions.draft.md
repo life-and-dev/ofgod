@@ -1,11 +1,4 @@
----
-description: "Misconception about the Holy Spirit — Path: god / spirit / what-is-spirit / not"
-keywords: "Misconception about the Holy Spirit, god, spirit, what-is-spirit, not"
----
-
-# What we know about the Holy Spirit
-
-This project understands the Holy Spirit as God's active Spirit, power, presence, and way of acting, proceeding from the Father. It is not Jesus Himself or a separate coequal person. Nicene Christianity understands the Spirit as a distinct divine person fully sharing the one divine essence with Father and Son, not a mode, creature, or divine part.
+# Misconceptions About The Holy Spirit
 
 ## There can only be 1 Holy Spirit
 

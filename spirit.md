@@ -23,18 +23,58 @@ keywords: Spirit of God, Holy Spirit identity, Ruach HaKadosh, Spirit personific
 
 > **"My Spirit"**
 
-According to Genesis 6:3; Isaiah 30:1, 42:1, 44:3, 59:21; Ezekiel 36:27, 37:14, 39:29; Joel 2:28-29; Haggai 2:5; Zechariah 4:6, 6:8. For example:
+According to Genesis 6:3; Isaiah 30:1, 42:1, 44:3, 59:21; Ezekiel 36:27, 37:14, 39:29; Joel 2:27-29; Haggai 2:5; Zechariah 4:6, 6:8. For example:
 
-> And [the LORD](name.md#lord) said, “**My Spirit** shall not strive with man forever, for he is indeed flesh...” — Genesis 6:3 (NKJV)
+> ...
+> * And that **I am the LORD your God, and none else**,
+> * And my people shall never be ashamed,
+> * And it shall come to pass afterward, that I will pour out **My Spirit** upon all flesh;
+>   * And your sons and your daughters shall prophesy,
+>   * Your old men shall dream dreams,
+>   * Your young men shall see visions.
+> * And also upon the servants and upon the handmaids in those days will I pour out **My Spirit**.
+> ...
+>
+> — Joel 2:27-29 (KJV), Acts 2:17
 
-The phrase "My Spirit" alone does not determine that the Spirit is *God's spiritual part*. For example Jesus was also called by God "My Son" (Matthew 2:15, 3:17, 17:5; Mark 1:11, 9:7; Luke 3:22, 9:35, 20:13; Acts 13:33; 2 Peter 1:17), yet the majority of Christians reject the idea that Jesus was [only a part of God](https://son.ofgod.info/partialism). Instead, we read that [Jesus](https://son.ofgod.info) refers to the Spirit as something other than himself. Jesus never refer to the Holy Spirit as "My Spirit", but instead:
+The phrase "My Spirit" alone does not determine that the Spirit is *God's spiritual part*. For example Jesus was also called by God "My Son" (Matthew 2:15, 3:17, 17:5; Mark 1:11, 9:7; Luke 3:22, 9:35, 20:13; Acts 13:33; 2 Peter 1:17), yet the majority of Christians reject the idea that Jesus was [only a part of God](https://son.ofgod.info/partialism). However, in Joel 2:27-29 quoted by Acts 2:17 the LORD God made it clear that He is the only God, but in the same passage He mention "My Spirit" twice which implies that His Spirit is literally Himself and not another divine person or god.
+
+However, [Jesus](https://son.ofgod.info) always refers to the Spirit as something other than himself. Unlike "the LORD", Jesus never refer to the Holy Spirit as "My Spirit", but instead Jesus uses phrases like:
 
 * "Spirit of the Father" (Matthew 10:20)
 * "Spirit of God" (Matthew 12:28)
 * "Holy Spirit" (Luke 11:13)
-* "Promise of the Father" (Luke 24:49)
+* "Promise of my Father" (Luke 24:49)
 * "Spirit of Truth" (John 14:17, 15:26, 16:13)
 * "Helper" (John 14:26)
+
+Paul wrote:
+
+> For the Spirit searches everything, even the depths of God. For who knows a person’s thoughts except the spirit of that person, which is in him? So also **no one comprehends the thoughts of God except the Spirit of God**.
+>
+> Now we have received not the spirit of the world, but **the Spirit who is from God**, that we might understand the things freely given us by God. And we impart this in words not taught by human wisdom but taught by the Spirit, interpreting spiritual truths to those who are spiritual. The natural person does not accept the things of **the Spirit of God**, for they are folly to him, and he is not able to understand them because they are spiritually discerned.
+>
+> The spiritual person judges all things, but is himself to be judged by no one.
+>
+>> “For who has understood the **mind of the LORD** *(Isaiah 40:13)* so as to instruct him?”
+>
+> — 1 Corinthians 2:11-16 (ESV)
+
+The LORD God does not have another higher god. "The Spirit who is from God" is an integrated [power from God](#power-of-most-high). Paul makes this clear in his second letter:
+
+> Yes, to this day whenever Moses is read a veil lies over their hearts. But when one turns to the LORD (Deuteronomy 30:10; Psalm 22:27), the veil is removed.
+>
+> Now **the LORD is the Spirit**, and where **the Spirit of the LORD is**, there is freedom. And we all, with unveiled face, beholding the glory of the LORD, are being transformed into the same image from one degree of glory to another. For this comes from **the LORD who is the Spirit**. — 2 Corinthians 3:15-18
+
+The Holy Spirit speaks God's personal words:
+
+> Therefore, as **the Holy Spirit says**,
+>
+> “Today, if you hear His voice, do not harden your hearts as in the rebellion, on the day of testing in the wilderness, where your fathers put **Me** to the test and saw **My works** for forty years. Therefore **I** was provoked with that generation, and said, ‘They always go astray in their heart; they have not known **My ways**.’ As **I swore in My wrath**, ‘They shall not enter **My rest**.’ ” (Psalm 95:7-11)
+>
+> Take care, brothers, lest there be in any of you an evil, unbelieving heart, leading you to fall away from **the living God**.
+>
+> — Hebrews 3:7-12 (ESV)
 
 ### Old Testament Witnesses
 
@@ -51,9 +91,66 @@ The phrase "My Spirit" alone does not determine that the Spirit is *God's spirit
 
 The apostles also call it "Spirit of God" (Romans 8:14; 1 Corinthians 2:11,14, 3:16; 6:11; 2 Corinthians 3:3; Ephesians 4:30; 1 Peter 4:14; 1 John 4:2) or "Holy Spirit" (Luke 11:13; John 20:22; Acts 7:51; 2 Corinthians 3:14; Ephesians 1:13, 4:30; 2 Peter 1:21).
 
-Luke even recalls that Jesus referred to the Holy Spirit as a part of God:
+Peter also identified the Holy Spirit is God Himself:
 
-> But if I cast out demons with **the finger of God**, surely [the kingdom of God](https://kingdom.ofgod.info) has come upon you. — Luke 11:20 (NKJV)
+> But Peter said, “Ananias, why has Satan filled your heart to lie to **the Holy Spirit** and to keep back for yourself part of the proceeds of the land? While it remained unsold, did it not remain your own? And after it was sold, was it not at your disposal? Why is it that you have contrived this deed in your heart? You have not lied to man but to **God**.” — Acts 5:3-4 (ESV)
+
+### Source of life
+
+God is the source of life:
+
+> Thus says God, the LORD, Who created the heavens and stretched them out, Who spread out the earth and what comes from it, **Who gives breath to the people on it and spirit to those who walk in it**... — Isaiah 42:5 (ESV)
+
+Yet, Elihu (and possibly Job too, since he did not correct him) stated:
+
+> **The Spirit of God** has made me, and the breath *(Spirit)* of the Almighty **gives me life**. — Job 33:4 (ESV)
+
+> [!TIP]
+> "breath" and "spirit" is the same word in Hebrew.
+
+If I pick up my child with my hands, one may say I carry the child "with my hands" or "myself." The analogy concerns action, not composition: God's Spirit is not a divine part. Scripture can attribute what God does through His Spirit directly to God Himself.
+
+For example:
+
+* [Both "the Most High" God and "the Holy Spirit" made Jesus mother pregnant.](#power-of-most-high)
+* [Both "God the Father" and "the Spirit" resurrected Jesus](#biblical-definitions)
+
+### Power of Most High
+
+Instead of God the Father, we read that "the Holy Spirit" made Mary pregnant:
+
+> When his mother Mary had been betrothed to Joseph, before they came together she was found **to be with child from the Holy Spirit**. — Matthew 1:18 (ESV)
+
+and
+
+> And the angel answered her, “**The Holy Spirit will come upon you**, and **the power of the Most High** will overshadow you; therefore the child to be born will be called holy ⁠— [the Son of God](https://son.ofgod.info/titles/son-of-god). — Luke 1:35 (ESV)
+
+> [!NOTE]
+> Luke describe "the Holy Spirit" not as another divine person, but instead as "**the power** of the Most High".
+
+### Finger of God
+
+> But if I with **the finger of God** cast out devils, no doubt the kingdom of God is come upon you. — Luke 11:20 (ESV)
+
+### Proceeding from the Father
+
+> These twelve Jesus sent out, instructing them... For it is not you who speak, but **the Spirit of your Father** speaking through you. — Matthew 10:5,20 (ESV)
+
+> And behold, I am sending **the promise of my Father** upon you. — Luke 24:49
+
+> “But when the Helper comes, whom I will send to you **from the Father**, the Spirit of truth, **who proceeds from the Father** *[(originates from the Father)](https://biblehub.com/interlinear/john/15-26.htm)*, he will bear witness about me. — John 15:26 (ESV)
+
+### Resurrection of Jesus
+
+Paul stated that it was God the Father, who raised Jesus from the dead:
+
+> Paul, an apostle - not from men nor through man, but through Jesus Christ and **God the Father who raised him from the dead**... -- Galatians 1:1 (ESV)
+
+But, Peter stated that it was the Holy Spirit, who raised Jesus from the dead:
+
+> For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death in the flesh but **made alive in the Spirit**... -- 1 Peter 3:18 (ESV)
+
+This is not a contradictions, but instead the Father raised Jesus and made Him alive by His Spirit ([power](#power-of-most-high)).
 
 ### Fruit of the Spirit
 
